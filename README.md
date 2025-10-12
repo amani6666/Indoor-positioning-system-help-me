@@ -19,6 +19,25 @@ The platform operates 24/7 and consists of three fundamental pillars:
 
 
 
+## 🔌 Wiring Connection Table
+
+| Component | Component Pin | ESP32 Pin | Signal Type | Notes |
+|-----------|---------------|-----------|-------------|-------|
+| **BMP280** | VCC | 3.3V | Power | ⚠️ DO NOT use 5V |
+| **BMP280** | GND | GND | Ground | Common ground |
+| **BMP280** | SCL | GPIO 22 | I2C Clock | Shared I2C bus |
+| **BMP280** | SDA | GPIO 21 | I2C Data | Shared I2C bus |
+| **MPU9250** | VCC | 3.3V | Power | ⚠️ DO NOT use 5V |
+| **MPU9250** | GND | GND | Ground | Common ground |
+| **MPU9250** | SCL | GPIO 22 | I2C Clock | Shared I2C bus |
+| **MPU9250** | SDA | GPIO 21 | I2C Data | Shared I2C bus |
+| **SOS Button** | Terminal 1 | GPIO 15 | Digital Input | With pull-down resistor |
+| **SOS Button** | Terminal 2 | GND | Ground | - |
+
+> **⚠️ Important:** Both sensors share the same I2C bus (SCL/SDA pins). Use 3.3V only!
+
+
+
 ## 🚨 Problem Statement
 
 Personal safety is a major concern in many contexts: assaults, harassment, accidents, or medical emergencies. Existing solutions (mobile apps, traditional emergency calls) have significant limitations:
