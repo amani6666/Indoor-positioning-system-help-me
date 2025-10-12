@@ -8,6 +8,17 @@ The platform operates 24/7 and consists of three fundamental pillars:
 2. **Management Center (CRM)**: Receives, processes, and coordinates real-time alerts, locating victims and directing security forces
 3. **Security Force Collaboration**: Close coordination with local police, gendarmerie, and emergency services for rapid interventions
 
+
+### Circuit Wiring Diagram
+
+<p align="center">
+  <img width="607" height="700" alt="ESP32 Wiring Diagram with BMP280 and MPU9250 sensors" src="https://github.com/user-attachments/assets/b34c3c14-104a-4809-9828-d6e6f0f25d3b" />
+</p>
+
+*Figure 1: Complete wiring diagram showing ESP32 connections to BMP280, MPU9250, and SOS button*
+
+
+
 ## 🚨 Problem Statement
 
 Personal safety is a major concern in many contexts: assaults, harassment, accidents, or medical emergencies. Existing solutions (mobile apps, traditional emergency calls) have significant limitations:
@@ -175,6 +186,5 @@ This project is part of an internship project for Heelpmee platform development.
 For questions or collaboration inquiries, please open an issue in this repository.
 
 ---
-<img width="607" height="700" alt="xx" src="https://github.com/user-attachments/assets/b34c3c14-104a-4809-9828-d6e6f0f25d3b" />
 
 **Made with ❤️ for personal safety and emergency response**
