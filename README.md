@@ -15,7 +15,7 @@ The platform operates 24/7 and consists of three fundamental pillars:
   <img width="607" height="700" alt="ESP32 Wiring Diagram with BMP280 and MPU9250 sensors" src="https://github.com/user-attachments/assets/b34c3c14-104a-4809-9828-d6e6f0f25d3b" />
 </p>
 
-*Figure 1: Complete wiring diagram showing ESP32 connections to BMP280, MPU9250, and SOS button*
+*Figure 1: real wiring photo showing ESP32 Wroom connections to BMP280, MPU9250, and SOS button*
 
 
 
