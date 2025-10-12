@@ -175,5 +175,6 @@ This project is part of an internship project for Heelpmee platform development.
 For questions or collaboration inquiries, please open an issue in this repository.
 
 ---
+<img width="607" height="700" alt="xx" src="https://github.com/user-attachments/assets/b34c3c14-104a-4809-9828-d6e6f0f25d3b" />
 
 **Made with ❤️ for personal safety and emergency response**
