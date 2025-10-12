@@ -9,6 +9,14 @@ The platform operates 24/7 and consists of three fundamental pillars:
 3. **Security Force Collaboration**: Close coordination with local police, gendarmerie, and emergency services for rapid interventions
 
 
+## 🎥 Demo Video
+
+Watch the Heelpmee Indoor Positioning System in action:
+
+[![Demo Video](https://img.youtube.com/vi/YOUR_VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=nNButrIOjBo))
+
+*Click the image above to watch the full demonstration*
+
 ### Circuit Wiring Diagram
 
 <p align="center">
