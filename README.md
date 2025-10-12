@@ -13,9 +13,10 @@ The platform operates 24/7 and consists of three fundamental pillars:
 
 Watch the Heelpmee Indoor Positioning System in action:
 
-[![Demo Video](https://img.youtube.com/vi/YOUR_VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=nNButrIOjBo))
+[![Demo Video](https://img.youtube.com/vi/nNButrIOjBo/0.jpg)](https://www.youtube.com/watch?v=nNButrIOjBo)
 
 *Click the image above to watch the full demonstration*
+
 
 ### Circuit Wiring Diagram
 
